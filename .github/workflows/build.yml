@@ -29,7 +29,7 @@ on:
       image_tag:
         description: '产出镜像标签'
         required: false
-        default: '100.1.3.10'
+        default: '100.1.3.11'
 
 env:
   REGISTRY: ghcr.io

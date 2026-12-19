@@ -2272,7 +2272,7 @@ jobs:
           grep -q "}, 2500);" "$S/src/lib/utils.ts"
           echo "--- 6) 续播秒起播 + 后台补源 ---"
           grep -q "isDirectPlay = !!(" "$S/src/app/play/page.tsx"
-          grep -q "normalizeTitle(result.title)" "$S/src/app/play/page.tsx"
+          grep -q "titlesMatch(result.title, videoTitleRef.current)" "$S/src/app/play/page.tsx"
           echo "--- 7) 常驻播放开关（不依赖网络/默认关闭/显眼按钮/m3u8先过滤广告） ---"
           grep -q "const mdBlocked = !mobileDataPlayRef.current" "$S/src/app/play/page.tsx"
           grep -q "autoplay: !mdBlocked" "$S/src/app/play/page.tsx"
